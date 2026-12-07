@@ -1,0 +1,48 @@
+# Xcode and Swift Package Manager
+.DS_Store
+.build/
+DerivedData/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+*.xcresult/
+*.xcarchive/
+*.ipa
+*.dSYM/
+*.dSYM.zip
+
+# Local configuration and signing material
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+Secrets.xcconfig
+Local.xcconfig
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.pfx
+*.cer
+*.p8
+*.pem
+*.key
+
+# Learner data and recordings
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+*.store
+*.store-wal
+*.store-shm
+*.m4a
+*.caf
+*.wav
+
+# Local QA artifacts
+*.log
+*.xcactivitylog
+TestResults/
+Artifacts/
+Screenshots/tmp/
